@@ -75,7 +75,7 @@ Reason: Handles class imbalance effectively
 
 ## 📊 Dashboard Preview
 
-![Customer Churn Dashboard](images/dashboard_preview.png)
+<img src="Customer_Churn_Project/images/dashboard_preview.png" width="100%">
 
 
 ---
@@ -83,6 +83,3 @@ Reason: Handles class imbalance effectively
 ## 💡 Business Impact
 This solution enables targeted retention campaigns instead of generic outreach, reducing revenue loss and improving customer lifetime value.
 
----
-
-## 📁 Project Structure
