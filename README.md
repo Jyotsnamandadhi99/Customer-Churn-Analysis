@@ -70,6 +70,13 @@ Reason: Handles class imbalance effectively
 - Churn Rate by Pricing Segment
 - Interactive filters
 - Model transparency panel
+  
+---
+
+## 📊 Dashboard Preview
+
+![Customer Churn Dashboard](images/dashboard_preview.png)
+
 
 ---
 
